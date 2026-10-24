@@ -1,4 +1,4 @@
-### HTW Studyplanner
+#### Studyplanner - Frontend
 
 * [[Home]]
 
