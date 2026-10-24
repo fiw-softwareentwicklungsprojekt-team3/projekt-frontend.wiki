@@ -12,6 +12,7 @@ Diese Wiki-Seite dokumentiert die Architektur, den technischen Aufbau, die lokal
 - [[Technologie-Stack & Voraussetzungen]]
 - [[Projekt- & Ordnerstruktur]]
 - [[Grundlayout & Rollenbasierte Navigation]]
+- [[Design-Regeln & Farbschema (HTW Corporate Design)]]
 - [[Lokale Entwicklung & Backend-Anbindung]]
 - [[Qualitätssicherung & CI/CD]]
 - [[Vorschau/Screenshots]]
