@@ -2,12 +2,17 @@
 
 * [[Home]]
 
-#### Frontend
-* [[Frontend-Architektur]]
-* [[Design-Regeln]]
-* [[Lokales Setup & Proxy|Frontend-Architektur#5-lokale-entwicklung--backend-anbindung]]
-* [[Frontend CI/CD|Frontend-Architektur#6-qualitätssicherung--cicd]]
+**Technik**
+- [[Technologie-Stack & Voraussetzungen]]
+- [[Projekt- & Ordnerstruktur]]
+- [[Grundlayout & Rollenbasierte Navigation]]
+- [[Design-Regeln & Farbschema (HTW Corporate Design)]]
+- [[Lokale Entwicklung & Backend-Anbindung]]
+- [[Qualitätssicherung & CI/CD]]
+- [[Vorschau/Screenshots]]
 
-#### Backend & Datenbank
-* [[Backend-Architektur]]
-* [[Datenbankmodell]]
+
+**Sonstiges**
+- [Ressourcen](https://github.com/fiw-softwareentwicklungsprojekt-team3/projekt-backend/wiki/Ressourcen)
+- [Glossar](https://github.com/fiw-softwareentwicklungsprojekt-team3/projekt-backend/wiki/Glossar)
+- [Projekt lokal starten](https://github.com/fiw-softwareentwicklungsprojekt-team3/projekt-backend/wiki/Startanleitung)
